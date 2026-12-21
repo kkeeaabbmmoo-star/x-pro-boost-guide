@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkeeaabbmmoo-star.github.io/x-pro-boost-guide/sitemap.xml
